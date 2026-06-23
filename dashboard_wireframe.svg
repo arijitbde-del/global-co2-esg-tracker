@@ -1,0 +1,195 @@
+<svg viewBox="0 0 1300 1450" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1300" height="1450" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="40" y="38" font-size="22" font-weight="bold" fill="#222222">Global CO2 &amp; ESG Corporate Tracker — Dashboard Wireframes</text>
+  <text x="40" y="60" font-size="12" fill="#6B7280">Layout reference for the four Tableau dashboards described in dashboard_design.md</text>
+
+  <!-- ===================== Dashboard 1: Executive Summary ===================== -->
+  <text x="40" y="95" font-size="15" font-weight="bold" fill="#14555A">Dashboard 1 — Executive Summary</text>
+  <rect x="40" y="105" width="580" height="280" fill="#FFFFFF" stroke="#E3E3E3" stroke-width="1.5"/>
+
+  <!-- KPI cards row -->
+  <g>
+    <rect x="55" y="118" width="130" height="60" fill="#F4F6F5" stroke="#E3E3E3"/>
+    <text x="120" y="140" font-size="9" fill="#6B7280" text-anchor="middle">TOTAL CO2 (2023)</text>
+    <text x="120" y="162" font-size="16" font-weight="bold" fill="#C98A3E" text-anchor="middle">37,003 Mt</text>
+
+    <rect x="195" y="118" width="130" height="60" fill="#F4F6F5" stroke="#E3E3E3"/>
+    <text x="260" y="140" font-size="9" fill="#6B7280" text-anchor="middle">YoY CHANGE</text>
+    <text x="260" y="162" font-size="16" font-weight="bold" fill="#C98A3E" text-anchor="middle">+2.1%</text>
+
+    <rect x="335" y="118" width="130" height="60" fill="#F4F6F5" stroke="#E3E3E3"/>
+    <text x="400" y="140" font-size="9" fill="#6B7280" text-anchor="middle">AVG ESG SCORE</text>
+    <text x="400" y="162" font-size="16" font-weight="bold" fill="#C98A3E" text-anchor="middle">57.8</text>
+
+    <rect x="475" y="118" width="130" height="60" fill="#F4F6F5" stroke="#E3E3E3"/>
+    <text x="540" y="140" font-size="9" fill="#6B7280" text-anchor="middle">COMPANIES TRACKED</text>
+    <text x="540" y="162" font-size="16" font-weight="bold" fill="#C98A3E" text-anchor="middle">180</text>
+  </g>
+
+  <!-- World emissions trend (left) -->
+  <rect x="55" y="190" width="270" height="180" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="65" y="205" font-size="10" font-weight="bold" fill="#222222">World Emissions Trend</text>
+  <polyline points="65,355 90,348 115,335 140,320 165,300 190,285 215,275 240,268 265,270 290,255 315,248" fill="none" stroke="#14555A" stroke-width="2"/>
+  <polygon points="65,355 90,348 115,335 140,320 165,300 190,285 215,275 240,268 265,270 290,255 315,248 315,365 65,365" fill="#14555A" opacity="0.08"/>
+
+  <!-- ESG trend (right) -->
+  <rect x="335" y="190" width="270" height="180" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="345" y="205" font-size="10" font-weight="bold" fill="#222222">ESG Trend Over Time</text>
+  <polyline points="345,330 370,322 395,315 420,308 445,300 470,290 495,280" fill="none" stroke="#14555A" stroke-width="2"/>
+
+  <!-- ===================== Dashboard 2: Global Emissions Overview ===================== -->
+  <text x="680" y="95" font-size="15" font-weight="bold" fill="#14555A">Dashboard 2 — Global Emissions Overview</text>
+  <rect x="680" y="105" width="580" height="280" fill="#FFFFFF" stroke="#E3E3E3" stroke-width="1.5"/>
+  <text x="1100" y="120" font-size="9" fill="#6B7280">Year: [2023 ▾]</text>
+
+  <!-- Top10 + percapita -->
+  <rect x="695" y="125" width="270" height="100" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="705" y="138" font-size="9" font-weight="bold" fill="#222222">Top 10 Emitters</text>
+  <rect x="710" y="148" width="120" height="8" fill="#14555A"/>
+  <rect x="710" y="160" width="100" height="8" fill="#14555A"/>
+  <rect x="710" y="172" width="85" height="8" fill="#14555A"/>
+  <rect x="710" y="184" width="70" height="8" fill="#14555A"/>
+  <rect x="710" y="196" width="55" height="8" fill="#14555A"/>
+
+  <rect x="975" y="125" width="270" height="100" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="985" y="138" font-size="9" font-weight="bold" fill="#222222">Per-Capita Leaders</text>
+  <rect x="990" y="148" width="115" height="8" fill="#3F6B8A"/>
+  <rect x="990" y="160" width="95" height="8" fill="#3F6B8A"/>
+  <rect x="990" y="172" width="80" height="8" fill="#3F6B8A"/>
+  <rect x="990" y="184" width="65" height="8" fill="#3F6B8A"/>
+  <rect x="990" y="196" width="50" height="8" fill="#3F6B8A"/>
+
+  <!-- Scatter -->
+  <rect x="695" y="235" width="550" height="80" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="705" y="248" font-size="9" font-weight="bold" fill="#222222">GDP vs Emissions Scatter (log x)</text>
+  <circle cx="730" cy="295" r="3" fill="#C98A3E"/>
+  <circle cx="760" cy="285" r="3" fill="#B6553C"/>
+  <circle cx="800" cy="290" r="3" fill="#3F6B8A"/>
+  <circle cx="850" cy="270" r="3" fill="#2E7D52"/>
+  <circle cx="900" cy="278" r="3" fill="#8E6C9E"/>
+  <circle cx="950" cy="260" r="3" fill="#4F8FA6"/>
+  <circle cx="1010" cy="265" r="3" fill="#C98A3E"/>
+  <circle cx="1080" cy="255" r="3" fill="#3F6B8A"/>
+  <circle cx="1150" cy="250" r="3" fill="#2E7D52"/>
+  <circle cx="1200" cy="252" r="3" fill="#B6553C"/>
+
+  <!-- ===================== Dashboard 3: Corporate ESG Performance ===================== -->
+  <text x="40" y="430" font-size="15" font-weight="bold" fill="#14555A">Dashboard 3 — Corporate ESG Performance</text>
+  <rect x="40" y="440" width="580" height="300" fill="#FFFFFF" stroke="#E3E3E3" stroke-width="1.5"/>
+  <text x="500" y="455" font-size="9" fill="#6B7280">Sector: [All ▾]</text>
+
+  <rect x="55" y="460" width="270" height="100" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="65" y="473" font-size="9" font-weight="bold" fill="#222222">ESG Score Distribution</text>
+  <rect x="70" y="510" width="10" height="40" fill="#14555A"/>
+  <rect x="84" y="500" width="10" height="50" fill="#14555A"/>
+  <rect x="98" y="485" width="10" height="65" fill="#14555A"/>
+  <rect x="112" y="495" width="10" height="55" fill="#14555A"/>
+  <rect x="126" y="515" width="10" height="35" fill="#14555A"/>
+  <line x1="100" y1="480" x2="100" y2="555" stroke="#C98A3E" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <rect x="335" y="460" width="270" height="100" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="345" y="473" font-size="9" font-weight="bold" fill="#222222">Pillar Scores by Sector</text>
+  <rect x="350" y="540" width="6" height="10" fill="#14555A"/>
+  <rect x="358" y="530" width="6" height="20" fill="#C98A3E"/>
+  <rect x="366" y="520" width="6" height="30" fill="#6B7280"/>
+  <rect x="385" y="535" width="6" height="15" fill="#14555A"/>
+  <rect x="393" y="525" width="6" height="25" fill="#C98A3E"/>
+  <rect x="401" y="515" width="6" height="35" fill="#6B7280"/>
+
+  <rect x="55" y="570" width="550" height="80" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="65" y="583" font-size="9" font-weight="bold" fill="#222222">ESG Score by Sector (Box Plot)</text>
+  <g stroke="#3A5A78" fill="#FFFFFF">
+    <line x1="80" y1="640" x2="80" y2="610" stroke-width="1"/>
+    <rect x="70" y="618" width="20" height="14"/>
+    <line x1="140" y1="638" x2="140" y2="605" stroke-width="1"/>
+    <rect x="130" y="615" width="20" height="16" fill="#FFFFFF"/>
+    <line x1="200" y1="635" x2="200" y2="600" stroke-width="1"/>
+    <rect x="190" y="610" width="20" height="18"/>
+  </g>
+
+  <rect x="55" y="660" width="270" height="70" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="65" y="673" font-size="9" font-weight="bold" fill="#222222">Carbon Intensity by Sector</text>
+  <rect x="70" y="685" width="100" height="7" fill="#8C3B2E"/>
+  <rect x="70" y="696" width="80" height="7" fill="#B5793B"/>
+  <rect x="70" y="707" width="60" height="7" fill="#6B7280"/>
+
+  <rect x="335" y="660" width="270" height="70" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="345" y="673" font-size="9" font-weight="bold" fill="#222222">Carbon Intensity vs E-Score</text>
+  <circle cx="360" cy="710" r="3" fill="#8C3B2E"/>
+  <circle cx="390" cy="700" r="3" fill="#3A5A78"/>
+  <circle cx="430" cy="695" r="3" fill="#2E7D52"/>
+  <circle cx="470" cy="715" r="3" fill="#B5793B"/>
+  <circle cx="520" cy="690" r="3" fill="#4F8FA6"/>
+
+  <!-- ===================== Dashboard 4: Country-Corporate Insights ===================== -->
+  <text x="680" y="430" font-size="15" font-weight="bold" fill="#14555A">Dashboard 4 — Country-Corporate Insights</text>
+  <rect x="680" y="440" width="580" height="300" fill="#FFFFFF" stroke="#E3E3E3" stroke-width="1.5"/>
+  <text x="1140" y="455" font-size="9" fill="#6B7280">Region: [All ▾]</text>
+
+  <rect x="695" y="460" width="550" height="160" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="705" y="473" font-size="9" font-weight="bold" fill="#222222">Country CO2/capita vs Company Environmental Score</text>
+  <circle cx="740" cy="600" r="3" fill="#C98A3E"/>
+  <circle cx="780" cy="560" r="3" fill="#B6553C"/>
+  <circle cx="820" cy="585" r="3" fill="#3F6B8A"/>
+  <circle cx="860" cy="540" r="3" fill="#2E7D52"/>
+  <circle cx="900" cy="570" r="3" fill="#8E6C9E"/>
+  <circle cx="940" cy="555" r="3" fill="#4F8FA6"/>
+  <circle cx="980" cy="595" r="3" fill="#C98A3E"/>
+  <circle cx="1020" cy="565" r="3" fill="#B6553C"/>
+  <circle cx="1060" cy="545" r="3" fill="#3F6B8A"/>
+  <circle cx="1100" cy="580" r="3" fill="#2E7D52"/>
+  <circle cx="1140" cy="550" r="3" fill="#8E6C9E"/>
+  <circle cx="1180" cy="600" r="3" fill="#4F8FA6"/>
+
+  <rect x="695" y="630" width="550" height="95" fill="#FFFFFF" stroke="#E3E3E3"/>
+  <text x="705" y="643" font-size="9" font-weight="bold" fill="#222222">Top / Bottom 10 Companies by ESG Score</text>
+  <line x1="705" y1="652" x2="1235" y2="652" stroke="#E3E3E3"/>
+  <text x="705" y="664" font-size="7.5" fill="#6B7280">Company</text>
+  <text x="900" y="664" font-size="7.5" fill="#6B7280">Sector</text>
+  <text x="1050" y="664" font-size="7.5" fill="#6B7280">Country</text>
+  <text x="1190" y="664" font-size="7.5" fill="#6B7280">Score</text>
+  <line x1="705" y1="670" x2="1235" y2="670" stroke="#F0F0F0"/>
+  <line x1="705" y1="684" x2="1235" y2="684" stroke="#F0F0F0"/>
+  <line x1="705" y1="698" x2="1235" y2="698" stroke="#F0F0F0"/>
+  <line x1="705" y1="712" x2="1235" y2="712" stroke="#F0F0F0"/>
+
+  <!-- ===================== Legend ===================== -->
+  <text x="40" y="775" font-size="13" font-weight="bold" fill="#222222">Shared color encoding</text>
+
+  <text x="40" y="800" font-size="10" font-weight="bold" fill="#6B7280">Region palette</text>
+  <g font-size="9" fill="#222222">
+    <rect x="40" y="810" width="12" height="12" fill="#C98A3E"/><text x="58" y="820">Africa</text>
+    <rect x="130" y="810" width="12" height="12" fill="#B6553C"/><text x="148" y="820">Asia</text>
+    <rect x="210" y="810" width="12" height="12" fill="#3F6B8A"/><text x="228" y="820">Europe</text>
+    <rect x="300" y="810" width="12" height="12" fill="#2E7D52"/><text x="318" y="820">North America</text>
+    <rect x="430" y="810" width="12" height="12" fill="#8E6C9E"/><text x="448" y="820">Oceania</text>
+    <rect x="520" y="810" width="12" height="12" fill="#4F8FA6"/><text x="538" y="820">South America</text>
+  </g>
+
+  <text x="40" y="850" font-size="10" font-weight="bold" fill="#6B7280">Sector palette</text>
+  <g font-size="9" fill="#222222">
+    <rect x="40" y="860" width="12" height="12" fill="#8C3B2E"/><text x="58" y="870">Energy</text>
+    <rect x="125" y="860" width="12" height="12" fill="#B5793B"/><text x="143" y="870">Materials</text>
+    <rect x="220" y="860" width="12" height="12" fill="#6B7280"/><text x="238" y="870">Industrials</text>
+    <rect x="320" y="860" width="12" height="12" fill="#3F6B8A"/><text x="338" y="870">Utilities</text>
+    <rect x="410" y="860" width="12" height="12" fill="#C98A3E"/><text x="428" y="870">Consumer Discretionary</text>
+    <rect x="600" y="860" width="12" height="12" fill="#7FA37A"/><text x="618" y="870">Consumer Staples</text>
+    <rect x="760" y="860" width="12" height="12" fill="#4F8FA6"/><text x="778" y="870">Health Care</text>
+    <rect x="870" y="860" width="12" height="12" fill="#3A5A78"/><text x="888" y="870">Financials</text>
+    <rect x="960" y="860" width="12" height="12" fill="#2E7D52"/><text x="978" y="870">Information Technology</text>
+    <rect x="40" y="885" width="12" height="12" fill="#8E6C9E"/><text x="58" y="895">Communication Services</text>
+    <rect x="230" y="885" width="12" height="12" fill="#A6745C"/><text x="248" y="895">Real Estate</text>
+  </g>
+
+  <text x="40" y="925" font-size="10" font-weight="bold" fill="#6B7280">Brand colors</text>
+  <g font-size="9" fill="#222222">
+    <rect x="40" y="935" width="12" height="12" fill="#14555A"/><text x="58" y="945">Primary (dark teal)</text>
+    <rect x="220" y="935" width="12" height="12" fill="#C98A3E"/><text x="238" y="945">Accent (gold)</text>
+  </g>
+
+  <line x1="40" y1="965" x2="1260" y2="965" stroke="#E3E3E3"/>
+  <text x="40" y="985" font-size="10" fill="#6B7280">Workbook background: white. Gridlines: #E3E3E3. Body text: #222222. No dark theme variant.</text>
+  <text x="40" y="1003" font-size="10" fill="#6B7280">Full worksheet, calculated field, parameter, and action specifications are in dashboard_design.md.</text>
+</svg>
